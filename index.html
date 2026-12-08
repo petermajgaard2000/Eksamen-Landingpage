@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE Athletics – Forstå din krop, optimer din træning</title>
+  <!-- Indlæser Roboto Mono fra Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP-HEADER + PRODUKTBAR -->
+  <header class="site-header">
+    <div class="top-nav-bar">
+      <div class="container header-inner">
+        <a href="#" class="logo" aria-label="PULSE Athletics forside">
+          <img src="images/logo.png" alt="PULSE Athletics logo">
+        </a>
+
+        <nav aria-label="Hovednavigation">
+          <ul id="primary-nav" class="nav-list">
+            <li><a href="#traening">TRÆNING</a></li>
+            <li><a href="#design">SKOLE&ARBEJDE</a></li>
+            <li><a href="#privat">PRIVAT</a></li>
+            <li><a href="#specs">SPECIFIKATIONER</a></li>
+            <li><a href="#anmeldelser">ANMELDELSER</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="menu-toggle-btn"
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Åbn eller luk navigation">
+            ☰
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUKT-UNDERBAR: PULSE CORE, PRIS OG BESTIL -->
+    <div class="product-subbar">
+      <div class="container subbar-inner">
+        <span class="product-name">PULSE CORE</span>
+        <div class="subbar-cta">
+          <span class="product-price">1299 kr</span>
+          <a href="#specs" class="btn btn-primary btn-sm">Bestil</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SEKTION MED Baggrund.png -->
+    <section class="hero" style="background-image: url('images /Baggrund.png');" aria-labelledby="hero-heading">
+      <div class="hero-scrim">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 id="hero-heading">FORSTÅ DIN KROP.<br>OPTIMER DIN<br>TRÆNING</h1>
+            <p class="lead">
+              Uret er designet til alle timer i døgnet, og passer perfekt til møder på arbejdspladsen, træning og fester
+            </p>
+            <div class="hero-rating" aria-label="4,8 stjerner på Trustpilot">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>4.8 stjerner på trustpilot</span>
+            </div>
+            <div class="hero-actions">
+              <a href="#specs" class="btn btn-primary">Bestil</a>
+              <a href="#stats" class="btn btn-outline-light">Se funktioner</a>
+            </div>
+            <div class="hero-badges" aria-label="Understøttede platforme og betalinger">
+              <span class="badge-pill"> Pay</span>
+              <span class="badge-pill">♥ Apple Health</span>
+              <span class="badge-pill" aria-hidden="true">◉</span>
+              <span class="badge-pill" aria-hidden="true">♡</span>
+              <span class="badge-pill">G Pay</span>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <img src="images/hero-watch.png" alt="PULSE CORE smartwatch med mørk urkasse og blå skærmdetaljer">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / TRÆNING: FULDBREDDE BANNER MED 3 ROTERENDE VIDEOER -->
+    <section id="traening" class="section-full">
+      <div class="container section-header-spaced">
+        <h2 class="section-tag">01/TRÆNING</h2>
+      </div>
+      <div class="full-banner-video">
+        <video id="training-video" src="images/01-traening-1.mp4" autoplay muted playsinline preload="metadata">
+          Din browser understøtter ikke video-afspilning.
+        </video>
+      </div>
+    </section>
+
+    <!-- 01 / PULSZONER & TEMPO: KOMPAKT 2X2 BILLEDGRID -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-tag">01/PULSZONER & TEMPO</h2>
+        </header>
+        <div class="bento-grid">
+          <img src="images/02-grid-1.png" alt="Løbetræning udendørs">
+          <img src="images/02-grid-2.png" alt="Styrketræning med fokus på puls">
+          <img src="images/02-grid-3.png" alt="Intervaltræning">
+          <img src="images/02-grid-4.jpg" alt="Restitution efter træning">
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / HEALTH STATS: 3 URSKIVER MED HVER SIN TEKST UNDER -->
+    <section id="stats" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-tag">01/HEALTH STATS</h2>
+        </header>
+
+        <div class="watches-3-grid">
+          <article class="watch-column">
+            <figure class="watch-media">
+              <img src="images/watch-sleep.png" alt="Urskive der viser løbe- og træningsdata">
+            </figure>
+            <div class="watch-copy">
+              <h3>Skarpere data. Bedre løb.</h3>
+              <p>Følg dit tempo, din distance, skridtfrekvens og dine pulszoner i realtid direkte på håndleddet. Uret måler din præstation ned til mindste detalje, så du ved præcis, hvornår du skal presse dig selv, og hvornår du skal holde igen for at slå din næste rekord.</p>
+            </div>
+          </article>
+
+          <article class="watch-column">
+            <figure class="watch-media">
+              <img src="images/watch-pulse.png" alt="Urskive der viser søvnfaser og søvnscore">
+            </figure>
+            <div class="watch-copy">
+              <h3>Vågn op fuldt opladet.</h3>
+              <p>Stærke resultater starter med god restitution. Få en dybdegående analyse af dine søvnfaser – fra let og dyb søvn til REM – samt en daglig søvnscore, så du hver morgen ved præcis, hvor klar din krop er til dagens træning og opgaver.</p>
+            </div>
+          </article>
+
+          <article class="watch-column">
+            <figure class="watch-media">
+              <img src="images/watch-readiness.png" alt="Urskive der viser helbreds- og aktivitetsmålinger">
+            </figure>
+            <div class="watch-copy">
+              <h3>Din krop i tal.</h3>
+              <p>Få det fulde overblik over dit helbred samlet ét sted. Med løbende måling af hvilepuls, stressniveau, iltmætning og daglig aktivitet bliver det nemt at spotte mønstre, forstå din krops signaler og bygge sunde vaner, der holder i længden.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / APP & INDSIGT -->
+    <section id="app" class="section">
+      <div class="container split-narrow">
+        <div class="split-content">
+          <span class="section-tag">01/APP & INDSIGT</span>
+          <h2>Alle dine nøgletal samlet</h2>
+          <ul class="cyan-list">
+            <li><strong>Readiness score:</strong> Se om kroppen er klar.</li>
+            <li><strong>Søvn:</strong> Følg kroppens restitution.</li>
+            <li><strong>Træningskurve:</strong> Se pulsen minut for minut.</li>
+            <li><strong>Kalorier:</strong> Overblik over dagens forbrug.</li>
+          </ul>
+        </div>
+        <figure class="app-mockup">
+          <img src="images/04-app-mockup.png" alt="Smartphone der viser PULSE Athletics mobilapp med grafer">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 / OVERBLIK I HVERDAGEN -->
+    <section id="design" class="section">
+      <div class="container split-narrow">
+        <figure class="arch-media">
+          <img src="images/05-architecture.png" alt="Minimalistisk arkitektur i sort-hvid">
+        </figure>
+        <div class="split-content">
+          <span class="section-tag">02/OVERBLIK I HVERDAGEN</span>
+          <h2>Stilrent og diskret i hverdagen</h2>
+          <ul class="cyan-list">
+            <li>Diskrete notifikationer</li>
+            <li>Påmindelser om pauser</li>
+            <li>Batteri til hele ugen</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / HVERDAGSUDTRYK: NORMALT BILLEDE SOM UDGANGSPUNKT – OVERLAY VED HOVER -->
+    <section class="section-full">
+      <div class="container section-header-spaced">
+        <h2 class="section-tag">02/HVERDAGSUDTRYK</h2>
+      </div>
+      <figure class="full-banner-overlay">
+        <img src="images/06-workday.png" alt="To personer arbejder koncentreret ved et skrivebord">
+        <figcaption class="banner-overlay-box">
+          <p class="banner-quote">
+            Et roligt og stilrent design, der passer naturligt ind ved studiebordet og på jobbet – uden at ligne et klodset træningsur.
+          </p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 03 / PÅ EGNE PRÆMISSER: INTERAKTIVT BILLEDGALLERI -->
+    <section id="privat" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-tag">03/PÅ EGNE PRÆMISSER</h2>
+        </header>
+        <div class="gallery-showcase">
+          <figure class="gallery-main-wide">
+            <img id="active-gallery-img" src="images/07-city-main.png" alt="Mand i frakke med udsigt over storby">
+          </figure>
+          <div class="gallery-thumbs" role="group" aria-label="Vælg stemningsbillede">
+            <button class="thumb-btn active" type="button" data-img="images/07-city-main.png" data-alt="Mand i frakke med udsigt over storby">
+              <img src="images/07-city-main.png" alt="">
+            </button>
+            <button class="thumb-btn" type="button" data-img="images/07-thumb-2.png" data-alt="Gadebillede i bevægelse">
+              <img src="images/07-thumb-2.png" alt="">
+            </button>
+            <button class="thumb-btn" type="button" data-img="images/07-thumb-3.png" data-alt="Aftenstemning i byen">
+              <img src="images/07-thumb-3.png" alt="">
+            </button>
+            <button class="thumb-btn" type="button" data-img="images/07-thumb-4.png" data-alt="Nærbillede af ur i hverdagsbrug">
+              <img src="images/07-thumb-4.png" alt="">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / BATTERI & DESIGN I FOKUS: ROULETTE MED 4 TEKSTER & HOVER-OVERLAY -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-tag">03/batteri & design i fokus</h2>
+        </header>
+
+        <div class="battery-showcase">
+          <figure class="battery-stage">
+            <img id="battery-main-img" src="images/08-exploded-watch.png" alt="Eksploderet visning af urets indre komponenter og batteri">
+            <figcaption class="battery-overlay">
+              <div class="battery-overlay-content">
+                <h3>Næste generation af strøm.</h3>
+                <p>Den nye Silicon-Carbon batteriteknologi pakker markant mere energi ind i et ultratyndt design – så du bruger tiden på træning frem for opladning.</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <div class="battery-controls-bar">
+            <div class="battery-thumbs" role="group" aria-label="Vælg ét af de 4 batteri- og designbilleder">
+              <button class="battery-thumb active" type="button"
+                data-img="images/08-exploded-watch.png"
+                data-alt="Eksploderet visning af urets indre komponenter og batteri"
+                data-title="Næste generation af strøm."
+                data-desc="Den nye Silicon-Carbon batteriteknologi pakker markant mere energi ind i et ultratyndt design – så du bruger tiden på træning frem for opladning.">
+                <img src="images/08-exploded-watch.png" alt="Billede 1: Eksploderet ur">
+              </button>
+
+              <button class="battery-thumb" type="button"
+                data-img="images/08-battery-2.png"
+                data-alt="Tre farver: Graphite Black, Titanium Grey og Forest Green"
+                data-title="Tre farver. Din stil."
+                data-desc="Vælg mellem tidløs Graphite Black, rå Titanium Grey eller markante Forest Green. Samme kompromisløse ydeevne i det udtryk, der passer til dig.">
+                <img src="images/08-battery-2.png" alt="Billede 2: Farvevarianter">
+              </button>
+
+              <button class="battery-thumb" type="button"
+                data-img="images/08-battery-3.png"
+                data-alt="Stilrent design til studie og arbejde"
+                data-title="Stilrent design. Skarpt fokus."
+                data-desc="Hold styr på møder og beskeder direkte fra håndleddet, så telefonen kan blive i tasken – i et minimalistisk design, der passer ind på både studie og arbejde.">
+                <img src="images/08-battery-3.png" alt="Billede 3: Studie og arbejde">
+              </button>
+
+              <button class="battery-thumb" type="button"
+                data-img="images/08-battery-4.png"
+                data-alt="Et ur til hele døgnets timer fra træning til aften"
+                data-title="Ét ur til alle døgnets timer."
+                data-desc="Fra studie og arbejde til højintens træning og aftenens fester. Det minimalistiske design skifter ubesværet gear med resten af din dag.">
+                <img src="images/08-battery-4.png" alt="Billede 4: Hele døgnet">
+              </button>
+            </div>
+
+            <button id="next-battery-btn" class="btn btn-secondary btn-sm" type="button">
+              Næste billede →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BREDDENÆRBILLEDE AF UR-PROFIL -->
+    <section class="section-full">
+      <figure class="watch-profile-banner">
+        <img src="images/08-watch-profile.png" alt="Nærbillede af PULSE smartwatch set fra siden">
+      </figure>
+    </section>
+
+    <!-- SPECIFIKATIONER (2x2 KLIKBARE BJÆLKER) -->
+    <section id="specs" class="section" aria-labelledby="specs-heading">
+      <div class="container specs-figma-wrap">
+        <header class="section-header">
+          <h2 id="specs-heading" class="section-tag">Specifikationer</h2>
+        </header>
+
+        <div class="specs-2x2-grid">
+          <!-- 1. BATTERI -->
+          <div class="spec-tile">
+            <button class="spec-trigger" type="button" aria-expanded="false">
+              <span>Batteri</span>
+              <span class="spec-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="spec-body" hidden>
+              <ul class="spec-points">
+                <li><strong>Batteritid:</strong> Op til 7+ dages batteritid ved normal daglig brug.</li>
+                <li><strong>Opladning:</strong> Magnetisk opladning med hurtig opstart, så uret hurtigt er klar igen.</li>
+                <li><strong>Strømstyring:</strong> Automatisk strømbesparelse ved lavt batteriniveau uden at miste grundlæggende tids- og aktivitetsvisning.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2. DESIGN & SKÆRM -->
+          <div class="spec-tile">
+            <button class="spec-trigger" type="button" aria-expanded="false">
+              <span>Design & Skærm</span>
+              <span class="spec-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="spec-body" hidden>
+              <ul class="spec-points">
+                <li><strong>Formfaktor:</strong> Rundt, slankt og let urhus med fysisk sideknap/krone og udskiftelig rem, designet til både træning, studie/arbejde og hverdagsbrug.</li>
+                <li><strong>Skærm:</strong> Farveskærm med høj kontrast og mørkt tema, optimeret til hurtig aflæsning af tal, grafer og notifikationer.</li>
+                <li><strong>Materialer:</strong> Mørk metal/komposit-ramme med turkise/mørke detaljer og behagelig rem til brug hele døgnet.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3. SUNDHEDSMÅLINGER -->
+          <div class="spec-tile">
+            <button class="spec-trigger" type="button" aria-expanded="false">
+              <span>Sundhedsmålinger</span>
+              <span class="spec-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="spec-body" hidden>
+              <ul class="spec-points">
+                <li><strong>Puls og intensitet:</strong> Optisk pulsmåler med live visning under træning, pulszoner samt hvilepuls-overblik (f.eks. vist i appen).</li>
+                <li><strong>Søvn og restitution:</strong> Registrerer søvnlængde og kobler data til en daglig readiness score / restitutionsvurdering.</li>
+                <li><strong>Aktivitet og energi:</strong> Måler daglig bevægelse, aktivitets-påmindelser i stillesiddende perioder og forbrændte kalorier (kcal).</li>
+                <li><strong>Træningsdata:</strong> Registrerer træningspas med overblik over pulsudvikling og varighed.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 4. SMART-FUNKTIONER -->
+          <div class="spec-tile">
+            <button class="spec-trigger" type="button" aria-expanded="false">
+              <span>Smart-funktioner</span>
+              <span class="spec-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="spec-body" hidden>
+              <ul class="spec-points">
+                <li><strong>Notifikationer:</strong> Diskrete beskeder og påmindelser direkte på håndleddet uden behov for at hive telefonen frem.</li>
+                <li><strong>PULSE-app:</strong> Samler readiness score, søvn, kalorier, hvilepuls og seneste træningskurve i ét overskueligt dashboard.</li>
+                <li><strong>Kompatibilitet:</strong> Synkroniserer med både iOS- og Android-smartphones.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANMELDELSER (KØRER PÅ ROTATION ÉN AD GANGEN) -->
+    <section id="anmeldelser" class="section" aria-labelledby="reviews-heading">
+      <div class="container reviews-wrap">
+        <header class="section-header">
+          <h2 id="reviews-heading" class="section-tag">Anmeldelser</h2>
+        </header>
+
+        <div class="reviews-carousel" aria-roledescription="karrusel" aria-label="Brugeranmeldelser på rotation">
+          <article class="review-card is-active">
+            <div class="review-author">
+              <p class="reviewer-name">Kasper M., 24 år (Studerende)</p>
+              <div class="review-stars" aria-label="5 ud af 5 stjerner">★★★★★</div>
+            </div>
+            <blockquote class="review-quote">
+              “Endelig et smartwatch der ikke ligner et stykke plastik-legetøj. Det sidder sindssygt godt på armen, og det skarpe titanium-look passer lige godt til træning som til universitetet”
+            </blockquote>
+          </article>
+
+          <article class="review-card" hidden>
+            <div class="review-author">
+              <p class="reviewer-name">Mathias L., 27 år (Designer)</p>
+              <div class="review-stars" aria-label="5 ud af 5 stjerner">★★★★★</div>
+            </div>
+            <blockquote class="review-quote">
+              “Jeg var træt af at skulle lade mit gamle ur op hver evig eneste aften. Dette kører bare derudaf, uden at man skal bekymre sig om batteriet”
+            </blockquote>
+          </article>
+
+          <article class="review-card" hidden>
+            <div class="review-author">
+              <p class="reviewer-name">Peter B., 29 år (Selvstændig)</p>
+              <div class="review-stars" aria-label="5 ud af 5 stjerner">★★★★★</div>
+            </div>
+            <blockquote class="review-quote">
+              "Man får virkelig fornemmelsen af et high-end luksusur, uden at man skal af med en bondegård. Det mørke 'True Black' univers er præcis så fedt i virkeligheden som på billederne"
+            </blockquote>
+          </article>
+
+          <article class="review-card" hidden>
+            <div class="review-author">
+              <p class="reviewer-name">Oliver K., 22 år (Studerende)</p>
+              <div class="review-stars" aria-label="5 ud af 5 stjerner">★★★★★</div>
+            </div>
+            <blockquote class="review-quote">
+              “Appen er vildt fed og super overskuelig. Ingen larm eller ligegyldige funktioner – bare rene tal på søvn og restitution, som man rent faktisk kan bruge til noget”
+            </blockquote>
+          </article>
+
+          <div class="review-controls">
+            <div class="review-dots" role="tablist" aria-label="Vælg anmeldelse">
+              <button class="review-dot active" type="button" data-index="0" aria-label="Anmeldelse 1" aria-selected="true"></button>
+              <button class="review-dot" type="button" data-index="1" aria-label="Anmeldelse 2" aria-selected="false"></button>
+              <button class="review-dot" type="button" data-index="2" aria-label="Anmeldelse 3" aria-selected="false"></button>
+              <button class="review-dot" type="button" data-index="3" aria-label="Anmeldelse 4" aria-selected="false"></button>
+            </div>
+            <div class="review-arrows">
+              <button id="prev-review-btn" class="btn btn-secondary btn-sm" type="button" aria-label="Forrige anmeldelse">←</button>
+              <button id="next-review-btn" class="btn btn-secondary btn-sm" type="button" aria-label="Næste anmeldelse">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-social">
+        <p class="footer-social-title">Find os på</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="X">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Kundeservice</h3>
+          <ul>
+            <li><a href="#">Kontakt os</a></li>
+            <li><a href="#">Supportcenter</a></li>
+            <li><a href="#">Brugervejledninger</a></li>
+            <li><a href="#">Levering & returnering</a></li>
+            <li><a href="#">Garanti</a></li>
+            <li><a href="#">Find forhandler</a></li>
+            <li><a href="#">Sammenlign produkter</a></li>
+            <li><a href="#">Salgs- og leveringsbetingelser</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Virksomhed</h3>
+          <ul>
+            <li><a href="#">Om os</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Ledige stillinger</a></li>
+            <li><a href="#">Bæredygtighed</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Erhverv</h3>
+          <ul>
+            <li><a href="#">Erhvervsløsninger</a></li>
+            <li><a href="#">Brandambassadør</a></li>
+            <li><a href="#">Udviklere</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Tilmeld dig vores nyhedsbrev</h3>
+          <form id="newsletter-form" class="newsletter-form">
+            <label for="name-input" class="visually-hidden">Navn</label>
+            <input type="text" id="name-input" placeholder="Navn" required>
+
+            <label for="email-input" class="visually-hidden">E-mail</label>
+            <input type="email" id="email-input" placeholder="E-mail" required>
+
+            <button type="submit" class="btn btn-primary btn-sm">Tilmeld</button>
+          </form>
+          <p id="newsletter-feedback" class="feedback-msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
