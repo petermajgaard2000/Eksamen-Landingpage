@@ -1073,3 +1073,42 @@ section[id] {
     justify-content: center;
   }
 }
+/* ==========================================================================
+11. 01/PULSZONER & TEMPO: 2X2 GRID + TEKST VED SIDEN AF
+   ========================================================================== */
+.pulszoner-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+/* Gør 2x2-billederne større, så de fylder hele venstre kolonne som i designet */
+.pulszoner-split .bento-grid {
+  max-width: none;
+}
+
+.pulszoner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pulszoner-text p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #d4d4d8;
+}
+
+.pulszoner-text strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* På mobil lægger teksten sig automatisk under billederne */
+@media (max-width: 820px) {
+  .pulszoner-split {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
